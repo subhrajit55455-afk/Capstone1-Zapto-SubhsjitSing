@@ -85,6 +85,4 @@ raw = pd.concat([raw, raw.sample(50, random_state=1)], ignore_index=True)       
 raw.to_csv("data/raw_daily_sales.csv", index=False)
 print(len(raw), "raw rows written")
 
-df=pd.read_csv("data/raw_daily_sales.csv")
-df
 
